@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Навчальний проект: Ісаак Ньютон</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Temporary embedded path fix if needed, but style.css is preferred */
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. Титульна сторінка -->
+    <header id="hero">
+        <h1 class="fade-in">Ісаак Ньютон</h1>
+        <p class="fade-in">Основоположник сучасної фізики</p>
+        <div class="scroll-indicator">
+            <span>&#8595;</span>
+        </div>
+    </header>
+
+    <!-- 2. Зміст -->
+    <section id="contents">
+        <h2 class="section-title fade-in">Зміст</h2>
+        <ul>
+            <li class="fade-in"><a href="#introduction">
+                    <div class="nav-card">
+                        <h3>Вступ</h3>
+                    </div>
+                </a></li>
+            <li class="fade-in"><a href="#biography">
+                    <div class="nav-card">
+                        <h3>Біографія</h3>
+                    </div>
+                </a></li>
+            <li class="fade-in"><a href="#physics">
+                    <div class="nav-card">
+                        <h3>Фізика</h3>
+                    </div>
+                </a></li>
+            <li class="fade-in"><a href="#optics">
+                    <div class="nav-card">
+                        <h3>Оптика</h3>
+                    </div>
+                </a></li>
+            <li class="fade-in"><a href="#maths">
+                    <div class="nav-card">
+                        <h3>Математика</h3>
+                    </div>
+                </a></li>
+            <li class="fade-in"><a href="#conclusion">
+                    <div class="nav-card">
+                        <h3>Висновки</h3>
+                    </div>
+                </a></li>
+            <li class="fade-in"><a href="#gallery">
+                    <div class="nav-card">
+                        <h3>Додатки</h3>
+                    </div>
+                </a></li>
+        </ul>
+    </section>
+
+    <!-- 3. Вступ -->
+    <section id="introduction">
+        <h2 class="section-title fade-in">Вступ</h2>
+        <div class="content-block fade-in">
+            <div class="text-content">
+                <p>Ісаак Ньютон — одна з найвпливовіших фігур в історії науки. Його праці змінили наше розуміння
+                    Всесвіту, заклавши основи класичної механіки, оптики та математичного аналізу.</p>
+                <p>Цей проект має на меті розкрити ключові етапи життя вченого, його найважливіші відкриття та їхнє
+                    значення для сучасного світу.</p>
+            </div>
+            <div class="image-content">
+                <!-- Placeholder for portrait if not copied yet, using a reliable external placeholder for now specific to context if local fails, but relying on relative path assuming images will be moved -->
+                <img src="./assets/newton_portrait.png" alt="Портрет Ісаака Ньютона"
+                    onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/3/39/GodfreyKneller-IsaacNewton-1689.jpg'">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Основна частина -->
+    <div id="main">
+        <!-- Біографія -->
+        <section id="biography">
+            <h2 class="section-title fade-in">Біографія</h2>
+            <div class="content-block fade-in">
+                <div class="text-content">
+                    <p>Ісаак Ньютон народився 4 січня 1643 року у Вулсторпі, Англія. Його дитинство не було легким, але
+                        вже в школі він виявив талант до конструювання механічних іграшок.</p>
+                    <p>У 1661 році вступив до Кембриджського університету. Під час епідемії чуми (1665–1667) був
+                        змушений повернутися додому, де зробив свої найбільші відкриття.</p>
+                </div>
+                <div class="image-content">
+                    <img src="./assets/newton_house.png" alt="Дім Ньютона">
+                </div>
+            </div>
+        </section>
+
+        <!-- Фізика -->
+        <section id="physics">
+            <h2 class="section-title fade-in">Закони Руху та Гравітація</h2>
+            <div class="content-block fade-in">
+                <div class="text-content">
+                    <h3>Три закони механіки</h3>
+                    <p>Ньютон сформулював три закони, які описують рух будь-якого тіла: закон інерції, закон сили (F=ma)
+                        та закон дії та протидії.</p>
+                    <h3>Закон всесвітнього тяжіння</h3>
+                    <p>Легенда про яблуко має під собою ґрунт: Ньютон усвідомив, що сила, яка змушує яблуко падати на
+                        землю, — це та сама сила, що утримує Місяць на орбіті. Це об'єднало земну та небесну механіку.
+                    </p>
+                </div>
+                <div class="image-content">
+                    <img src="./assets/principia.png" alt="Principia Mathematica">
+                </div>
+            </div>
+        </section>
+
+        <!-- Оптика -->
+        <section id="optics">
+            <h2 class="section-title fade-in">Оптика</h2>
+            <div class="content-block fade-in">
+                <div class="image-content">
+                    <img src="./assets/newton_prism.png" alt="Експеримент з призмою"
+                        onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Newton_prism_experiment.jpg/640px-Newton_prism_experiment.jpg'">
+                </div>
+                <div class="text-content">
+                    <h3>Природа світла</h3>
+                    <p>За допомогою призми Ньютон довів, що біле світло складається з усіх кольорів веселки. Це
+                        відкриття лягло в основу спектрального аналізу.</p>
+                    <h3>Телескоп-рефлектор</h3>
+                    <p>Він винайшов перший дзеркальний телескоп (рефлектор), який дозволив уникнути хроматичних аберацій
+                        лінзових телескопів і став прототипом сучасних потужних телескопів.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Математика -->
+        <section id="maths">
+            <h2 class="section-title fade-in">Математика</h2>
+            <div class="content-block fade-in">
+                <div class="text-content">
+                    <h3>Числення нескінченно малих</h3>
+                    <p>Ньютон (незалежно від Лейбніца) розробив диференціальне та інтегральне числення — математичний
+                        апарат, без якого неможлива сучасна наука та інженерія.</p>
+                </div>
+                <div class="image-content">
+                    <img src="./assets/newton_telescope.png" alt="Ньютон за роботою"
+                        onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/d/dd/Godfrey_Kneller_-_Sir_Isaac_Newton_-_Google_Art_Project.jpg'">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 5. Висновки -->
+    <section id="conclusion">
+        <h2 class="section-title fade-in">Висновки</h2>
+        <div class="content-block fade-in" style="flex-direction: column; text-align: center;">
+            <p>Внесок Ісаака Ньютона у розвиток цивілізації важко переоцінити. Він не лише пояснив закони природи, а й
+                дав людству інструменти для їх пізнання.</p>
+            <p>Його слова "Якщо я бачив далі інших, то це тому, що стояв на плечах гігантів" залишаються символом
+                наукового прогресу.</p>
+        </div>
+    </section>
+
+    <!-- 6. Додатки -->
+    <section id="gallery">
+        <h2 class="section-title fade-in">Додатки</h2>
+        <div class="gallery-grid fade-in">
+            <div class="gallery-item">
+                <img src="./assets/newton_portrait.png" alt="Портрет"
+                    onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/3/39/GodfreyKneller-IsaacNewton-1689.jpg'">
+                <div class="caption">Офіційний портрет</div>
+            </div>
+            <div class="gallery-item">
+                <img src="./assets/newton_prism.png" alt="Призма"
+                    onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Newton_prism_experiment.jpg/640px-Newton_prism_experiment.jpg'">
+                <div class="caption">Досліди з оптикою</div>
+            </div>
+            <div class="gallery-item">
+                <img src="./assets/newton_telescope.png" alt="Телескоп"
+                    onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/d/dd/Godfrey_Kneller_-_Sir_Isaac_Newton_-_Google_Art_Project.jpg'">
+                <div class="caption">Ньютон у кабінеті</div>
+            </div>
+            <div class="gallery-item">
+                <img src="./assets/telescope_replica.png" alt="Репліка телескопа">
+                <div class="caption">Репліка телескопа Ньютона</div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; opacity: 0.5;">
+        <p>&copy; 2026 Навчальний проект</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
